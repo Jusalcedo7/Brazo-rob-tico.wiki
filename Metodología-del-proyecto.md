@@ -36,7 +36,13 @@ Posteriormente se imprime el esqueleto del brazo y se adquieren los 6 servomotor
 
 ![Construcción esqueleto](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Monataje/Hardware/Construcci%C3%B3n%20del%20esqueleto.jpg)
 
-![Union esqueleto con servomotes](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Monataje/Hardware/Montaje%20de%20servomotores%20en%20el%20esqueleto.jpg)
+![Union esqueleto con servomotores](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Monataje/Hardware/Montaje%20de%20servomotores%20en%20el%20esqueleto.jpg)
+
+Una vez se finalizó el proceso anterior, se procedió a crear la PCB utilizando el software Kicad. 
+Inicialmente se implementó el circuito hecho en Wokwi, haciendo modificaciones al incluir un jack para la alimentación y un condensador de 1000mf/16V para regular el voltaje y evitar que ocurran caídas en este mismo. Además de añadir sockets para que los elementos en la PCB sean Removibles.
+
+![Esquema circuito PCB](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Hardware/Esquemas%20PCB/Esquema%20PCB/Esquema%20PCB.PNG)
+
  
 
 
