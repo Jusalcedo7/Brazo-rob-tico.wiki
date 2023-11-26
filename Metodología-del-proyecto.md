@@ -25,8 +25,18 @@ Basándonos en el diagrama de caja negra, seleccionamos las tecnologías que mej
 
 ![Diagrama tecnológico](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Diagramas/CAJA%20TECNOLOGICA.png)
 
+# **Montaje del proyecto**
+Para el montaje del proyecto se tuvieron en cuenta 2 partes las cuales son: el hardware y software.
+## Hardware
+Para esta parte se inició planteando el circuito eléctrico a traves del software de simulación de Wokwi. En el cual se conectan 6 servomotores a él microcontrolador ESP32
 
+![Circuito Wokwi](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Monataje/Hardware/Circuito%20wokwi.PNG)
 
+Posteriormente se imprime el esqueleto del brazo y se adquieren los 6 servomotores. Por lo cual, se inicia el proceso de incorporar el esqueleto con los servomotores.
 
+![Construcción esqueleto](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Monataje/Hardware/Construcci%C3%B3n%20del%20esqueleto.jpg)
+
+![Union esqueleto con servomotes](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Monataje/Hardware/Montaje%20de%20servomotores%20en%20el%20esqueleto.jpg)
+ 
 
 
