@@ -46,11 +46,19 @@ Luego, adaptamos el circuito que habíamos hecho en Wokwi, agregando un jack par
 
 ![Esquema circuito PCB](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Hardware/Esquemas%20PCB/Esquema%20PCB/Esquema%20PCB.PNG)
 
-La representación 3D de la PCB es el siguiente:
+La representación 3D de la PCB es la siguiente:
 * Vista frontal:
+
 ![Frontal](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Hardware/Esquemas%20PCB/Visualizaci%C3%B3n%203d/Visualizaci%C3%B3n%203d%20PCB-%20Frontal.png)
+
 * Vista Posterior:
+
 ![Posterior](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Hardware/Esquemas%20PCB/Visualizaci%C3%B3n%203d/Visualizaci%C3%B3n%203d%20PCB-%20Posterior.png)
+
+Para finalizar con el hardware, imprimimos la PCB por medio de los archivos GERBER de esta misma.
+
+![GERBER](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Hardware/Esquemas%20PCB/Archivos%20Gerber/Im%C3%A1gen/Gerber.PNG)
+
 
  
 
