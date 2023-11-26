@@ -59,7 +59,7 @@ Para finalizar con el hardware, imprimimos la PCB por medio de los archivos GERB
 
 ![GERBER](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Hardware/Esquemas%20PCB/Archivos%20Gerber/Im%C3%A1gen/Gerber.PNG)
 
-
+## *Software*
  
 
 
