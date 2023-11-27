@@ -1,4 +1,4 @@
-# **Errores de impresión de case*
+# **Errores de impresión de case**
 El case que imprimimos tenía problemas con los espacios de los servomotores SG90, porque los habíamos cambiado. Intentamos adaptar los empaques de diferentes maneras para que quedaran, pero no pudimos solucionar el servomotor de la garra. Además, tuvimos problemas para conseguir los tornillos del case, por su pequeño tamaño y forma. Esto hizo que algunas partes quedaran sueltas, sobre todo la garra.
 
 ![Garra dañada](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Monataje/Hardware/Garra%20da%C3%B1ada.jpg)
