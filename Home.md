@@ -28,5 +28,5 @@ En el siguiente video se dará a conocer lo siguiente:
 * Recomendaciones y conclusiones.
 Esto con la finalidad de ampliar el alcance de mi proyecto y hacer que sea más sencillo y rápido de entender.
 
-Enlace video(falta)
+[Enlace video ](https://youtu.be/LKNlRhddJeg)
 
