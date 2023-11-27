@@ -24,6 +24,23 @@ Una vez se tuvieron los rangos de movimientos, se probó que se recibieran datos
 ![main prefinal](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Monataje/Software/Main%20prefinal.png)
 
 # **Explicación de cómo funciona el código con las distintas interfaces**
+Este código implementa un servidor en Python que recepta conexiones a través de WiFi y dirige un brazo robótico según los datos recibidos, utilizando los módulos "socket", "servo", "sleep" y "wifiAP".
+
+Primero, se importan los módulos esenciales: "socket" para la comunicación, "Servo" para la manipulación de servomotores, "sleep" para las pausas, y el módulo "wifiAP" para establecer la conexión WiFi.
+
+Luego, se asigna un nombre a cada pin al cual se conectará cada servomotor del brazo robótico. Las designaciones son las siguientes:
+
+Garra (asignada al pin 2)
+Muñeca pitch (asignada al pin 4)
+Muñeca yaw (asignada al pin 5)
+Brazo (asignada al pin 18)
+Antebrazo (asignada al pin 19)
+Base (asignada al pin 21)
+Se configura la dirección y el puerto del servidor TCP. En este caso, el servidor escucha en todas las interfaces de red ('0.0.0.0') en el puerto 3000. El tamaño del búfer para recibir datos se establece en 128 bytes. Además, se establece la conexión WiFi utilizando la función "connect" del módulo "wifiAP" y asignándole un SSID.
+
+A continuación, se definen dos funciones: una para extraer el identificador del servo y otra para obtener los grados a los cuales debe moverse a partir de los datos recibidos. También se crea una función que ejecuta el movimiento del servo correspondiente según los datos interpretados por las funciones anteriores, dependiendo del identificador extraído.
+
+Se crea un socket, se enlaza al puerto y dirección especificados, y se pone en modo escucha. Cuando se establece una conexión, se entra en un bucle donde se reciben datos y se ejecuta la función "exec" para controlar el brazo robótico.
 
 # Aplicación por medio de mi MIT App Inventor
 Por medio de MIT App Inventor se creó una APK que por medio de slicers enviara datos que corresponderían al movimiento del servomotor en la sección deseada. Estos datos se enviarían a traves de la dirección IP de la ESP32 y el puerto 3000. 
