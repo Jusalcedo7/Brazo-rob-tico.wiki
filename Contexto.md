@@ -10,3 +10,7 @@ Asegurar y promover un medio para el aprendizaje seguro utilizando el proyecto p
 # **Alcance**
 El alcance del proyecto es diseñar y construir un robot con 6 grados de libertad que se pueda usar en entornos de aprendizaje personales, o grupales como escuelas o semilleros, donde los estudiantes puedan aprender sobre electrónica básica y robótica de una forma segura y divertida. El robot se podrá controlar desde una aplicación móvil que se comunicará con el microcontrolador ESP32 que llevará el robot. El software Kicad se utilizará para diseñar los circuitos electrónicos que se necesiten para el funcionamiento del robot.
 
+# **Cronograma**
+Para la creación del cronograma se tomó en cuenta que iban a ser 16 semanas (4 meses), en los cuales deberíamos desarrollar el proyecto. Por lo tanto, se distribuyeron las tareas de manera que sean posibles de hacer en el tiempo estipulado.
+
+![Cronograma](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Presentaci%C3%B3n%20del%20proyecto/Cronograma.PNG)
