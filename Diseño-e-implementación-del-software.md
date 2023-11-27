@@ -1,4 +1,8 @@
 # **Diagrama de flujo sobre las tareas a realizar**
+A continuación, se presenta un diagrama de flujo el cual muestra como interactúan todas las tareas del programa entre si.
+
+
+
 
 # **Código sobre las diferentes pruebas de actuadores**
 El código de prueba que usamos se basaba en el rango de movimiento de los servomotores, desde el grado mínimo al máximo (0-180 grados). El movimiento se hacía por PWM, como se puede ver a continuación:
