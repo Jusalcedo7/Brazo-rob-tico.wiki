@@ -17,14 +17,20 @@ Una vez se tuvieron los rangos de movimientos, se probó que se recibieran datos
 ![Wifi 1](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Monataje/Software/wifi%201.png)
 
 ![Wifi 2](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Monataje/Software/wifi%202.png)
-
 ![main prefinal](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Monataje/Software/Main%20prefinal.png)
 
 # **Explicación de cómo funciona el código con las distintas interfaces**
 
 # Aplicación por medio de mi MIT App Inventor
-Por medio de MIT App Inventor se creó una APP que por medio de slicers enviara datos que corresponderían al movimiento del servomotor en la sección deseada. Estos datos se enviarían a traves de la dirección IP de la ESP32 y el puerto 3000. 
-Imagen de la APP:
+Por medio de MIT App Inventor se creó una APK que por medio de slicers enviara datos que corresponderían al movimiento del servomotor en la sección deseada. Estos datos se enviarían a traves de la dirección IP de la ESP32 y el puerto 3000. 
+Imagen de la APK:
 
 ![APP](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Software/ARM%20UNAL%20APP/Visulizaci%C3%B3n%20APP%20.jpg)
+
+[Link código APK](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Software/ARM%20UNAL%20APP/Robot_Arm_Control.aia)
+
+[Link APK](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Software/ARM%20UNAL%20APP/Robot_Arm_Control%20.apk)
+
+
+
 
