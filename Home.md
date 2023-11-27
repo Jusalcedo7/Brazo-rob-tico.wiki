@@ -12,4 +12,6 @@
 # *Poster*
 Este proyecto fue presentado en la feria Ingenia Futuro, la cual fue organizada por la Universidad Nacional de Colombia. Utilizando el siguiente poster:
 
-[Poster ARM UNAL](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Documentaci%C3%B3n%20Ingenia%20futuro/Poster%20Arm%20Unal.pdf)
+![Poster](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Documentaci%C3%B3n%20Ingenia%20futuro/Poster%20Arm%20Unal.jpg)
+
+
