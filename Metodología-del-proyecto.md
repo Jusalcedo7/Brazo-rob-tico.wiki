@@ -27,7 +27,7 @@ Basándonos en el diagrama de caja negra, seleccionamos las tecnologías que mej
 
 # **Montaje del proyecto**
 Para el montaje del proyecto se tuvieron en cuenta 2 partes las cuales son: el hardware y software.
-## Hardware
+## *Hardware*
 Para esta parte se inició planteando el circuito eléctrico a traves del software de simulación de Wokwi. En el cual se conectan 6 servomotores a él microcontrolador ESP32
 
 ![Circuito Wokwi](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Monataje/Hardware/Circuito%20wokwi.PNG)
@@ -55,11 +55,15 @@ La representación 3D de la PCB es la siguiente:
 
 ![Posterior](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Hardware/Esquemas%20PCB/Visualizaci%C3%B3n%203d/Visualizaci%C3%B3n%203d%20PCB-%20Posterior.png)
 
-Para finalizar con el hardware, imprimimos la PCB por medio de los archivos GERBER de esta misma.
+Para finalizar con el hardware, imprimimos la PCB por medio de los archivos GERBER de esta misma y la ensamblamos con todo el conjunto.
 
 ![GERBER](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Hardware/Esquemas%20PCB/Archivos%20Gerber/Im%C3%A1gen/Gerber.PNG)
 
+![Brazo final](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Monataje/Hardware/Brazo%20Ensamblado%20final.jpg)
+
 ## *Software*
+
+Para la implementación del Software, en primer lugar se establecio el rango minimo y máximo del movimiento.
  
 
 
