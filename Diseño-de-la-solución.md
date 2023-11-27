@@ -15,4 +15,5 @@ Basándonos en el diagrama de caja negra, seleccionamos las tecnologías que mej
 
 ### Diagrama de flujo general del proyecto
 Después de saber cómo funcionaría la solución y qué tecnologías necesitaría, determinamos cómo se comunicaría con el usuario para lograr el propósito deseado.
+
 ![Diagrama Usuario](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Diagramas/Diagrama%20de%20flujo%20interacci%C3%B3n%20con%20el%20usuario.jpeg)
