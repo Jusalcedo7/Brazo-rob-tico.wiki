@@ -6,7 +6,7 @@ El case que imprimimos tenía problemas con los espacios de los servomotores SG9
 ![Tornillo malo](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Monataje/Hardware/Tornillo%20malo.jpg)
 
 
-# **Las pruebas de movimientos de los servomotores**
+# **Fallos cable de conexión ESP32 y código de prueba**
 Al momento de establecer los rangos de movimientos de los servomotores nosotros estábamos alimentando a estos por medio de la PCB y resulta que nuestro cable estaba dañado por lo cual el flujo de corriente se interrumpía y no se generaba correctamente el movimiento, sino que solo se movía 90 grados y se reiniciaba. Además, el código provisto de ejemplo por el profesor nos daba falla ya que no llegaba a los márgenes de movimientos requeridos por nosotros.
 
 ![profe cod](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Monataje/Software/profe%20cod.png)
