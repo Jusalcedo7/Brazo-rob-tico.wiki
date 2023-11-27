@@ -1,7 +1,7 @@
 # **Diagrama de flujo sobre las tareas a realizar**
 A continuación, se presenta un diagrama de flujo el cual muestra como interactúan todas las tareas del programa entre si.
 
-
+![Flujo](https://github.com/Jusalcedo7/Brazo-rob-tico/blob/main/Monataje/Software/Blank%20diagram.png)
 
 
 # **Código sobre las diferentes pruebas de actuadores**
